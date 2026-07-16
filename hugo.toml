@@ -1,0 +1,26 @@
+baseURL = 'https://sealight.org/'
+languageCode = 'ja'
+title = 'Sealight Advisory'
+theme = "ananke"
+
+[menu]
+  [[menu.main]]
+    identifier = "home"
+    name = "ホーム"
+    url = "/"
+    weight = 10
+  [[menu.main]]
+    identifier = "about"
+    name = "会社概要"
+    url = "/about/"
+    weight = 20
+  [[menu.main]]
+    identifier = "services"
+    name = "サービス"
+    url = "/services/"
+    weight = 30
+  [[menu.main]]
+    identifier = "contact"
+    name = "お問い合わせ"
+    url = "/contact/"
+    weight = 40
